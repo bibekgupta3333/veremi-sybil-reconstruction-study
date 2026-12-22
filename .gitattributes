@@ -1,0 +1,8 @@
+*.pdf binary
+*.zip binary
+*.csv -text -whitespace
+*.ipynb -whitespace
+*.bst -whitespace
+*.sty -whitespace
+*.tex -whitespace
+*.bib -whitespace

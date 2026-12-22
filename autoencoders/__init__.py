@@ -1,0 +1,1 @@
+"""Window-based detection baselines."""

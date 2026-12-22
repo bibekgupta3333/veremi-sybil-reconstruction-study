@@ -1,0 +1,196 @@
+\section{Results}
+\label{sec:results}
+
+\begin{table*}[t]
+\centering
+\small
+\setlength{\tabcolsep}{2pt}
+\begin{tabular}{@{}llcccccc@{}}
+\toprule
+Model & Score & $T{=}64$ & $T{=}48$ & $T{=}32$ & $T{=}20$ & $T{=}10$ & $T{=}5$ \\
+\midrule
+One-class ConvAE & reconstruction & 0.657\,$\pm$\,0.004 & 0.682\,$\pm$\,0.006 & 0.734\,$\pm$\,0.003 & 0.756\,$\pm$\,0.010 & 0.759\,$\pm$\,0.002 & 0.782\,$\pm$\,0.001 \\
+ & length-matched & 0.659\,$\pm$\,0.004 & 0.688\,$\pm$\,0.007 & 0.740\,$\pm$\,0.003 & 0.760\,$\pm$\,0.010 & 0.750\,$\pm$\,0.002 & 0.776\,$\pm$\,0.002 \\
+ & Mahalanobis & 0.322\,$\pm$\,0.015 & 0.446\,$\pm$\,0.015 & 0.505\,$\pm$\,0.012 & 0.540\,$\pm$\,0.029 & 0.616\,$\pm$\,0.018 & 0.608\,$\pm$\,0.013 \\
+Masked AE TabMlp & masked recon. & 0.531\,$\pm$\,0.002 & 0.607\,$\pm$\,0.001 & 0.657\,$\pm$\,0.002 & 0.667\,$\pm$\,0.002 & 0.668\,$\pm$\,0.002 & 0.653\,$\pm$\,0.003 \\
+Masked AE TabResnet & masked recon. & 0.595\,$\pm$\,0.003 & 0.650\,$\pm$\,0.002 & 0.696\,$\pm$\,0.001 & 0.707\,$\pm$\,0.001 & 0.693\,$\pm$\,0.006 & 0.685\,$\pm$\,0.001 \\
+ & length-matched & 0.578\,$\pm$\,0.004 & 0.640\,$\pm$\,0.002 & 0.678\,$\pm$\,0.001 & 0.692\,$\pm$\,0.001 & 0.681\,$\pm$\,0.008 & 0.677\,$\pm$\,0.001 \\
+\midrule
+Unlabeled ConvAE & reconstruction & 0.482\,$\pm$\,0.001 & 0.485\,$\pm$\,0.001 & 0.612\,$\pm$\,0.004 & 0.619\,$\pm$\,0.001 & 0.636\,$\pm$\,0.003 & 0.643\,$\pm$\,0.002 \\
+ & Mahalanobis & 0.340\,$\pm$\,0.010 & 0.333\,$\pm$\,0.006 & 0.421\,$\pm$\,0.024 & 0.468\,$\pm$\,0.016 & 0.530\,$\pm$\,0.020 & 0.580\,$\pm$\,0.002 \\
+Supervised ConvAE & head & 0.928\,$\pm$\,0.002 & 0.928\,$\pm$\,0.002 & 0.929\,$\pm$\,0.002 & 0.924\,$\pm$\,0.001 & 0.916\,$\pm$\,0.001 & 0.909\,$\pm$\,0.002 \\
+ & reconstruction & 0.481\,$\pm$\,0.004 & 0.482\,$\pm$\,0.003 & 0.597\,$\pm$\,0.002 & 0.606\,$\pm$\,0.004 & 0.625\,$\pm$\,0.005 & 0.626\,$\pm$\,0.005 \\
+\midrule
+Length only & $-n$ & 0.535 & 0.530 & 0.559 & 0.547 & 0.530 & 0.517 \\
+\bottomrule
+\end{tabular}
+\alt{Table of GridSybil test window AUROC for each model and score at windows of 64 to 5 messages. The supervised ConvAE head scores 0.91 to 0.93 at every window. One-class ConvAE reconstruction rises from 0.66 at T 64 to 0.78 at T 5 and keeps that level when length-matched. Masked autoencoders score 0.53 to 0.71. Unlabeled ConvAE reconstruction scores 0.48 to 0.64, and Mahalanobis scores are often below 0.5. Length only scores 0.52 to 0.56.}
+\caption{GridSybil vs.\ benign: test window AUROC, mean $\pm$ sample sd over seeds 0--3. Length-matched:
+Eq.~(\ref{eq:lm}); Mahalanobis: on the latent $z$; masked recon.: masked reconstruction. $T{\ge}48$ and $T{\le}32$
+differ in input and test vehicles. Length only: score $-n$ on the one-class test windows (mixed test windows: within
+0.002). At $T{=}64$, scaling includes mixed training and internal validation rows even for one-class fits. At $T{=}48$, unlabeled scaling includes validation rows.}
+\label{tab:gridsybil}
+\end{table*}
+
+\begin{table}[t]
+\centering
+\small
+\setlength{\tabcolsep}{1.3pt}
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+ & \makebox[0pt][l]{\makebox[23pt]{Replay}} & & \makebox[0pt][l]{\makebox[23pt]{Random}} & & \makebox[0pt][l]{\makebox[23pt]{Disruptive}} & \\
+Score & $T{=}32$ & $T{=}5$ & $T{=}32$ & $T{=}5$ & $T{=}32$ & $T{=}5$ \\
+\midrule
+One-class recon. & 0.387 & 0.664 & 0.967 & 0.991 & 0.598 & 0.792 \\
+\quad matched & 0.509 & 0.583 & 0.988 & 0.997 & 0.716 & 0.764 \\
+\quad len.\,$\times$\,start & 0.500 & 0.415 & 0.992 & 0.995 & 0.717 & 0.649 \\
+One-class Mahal. & 0.342 & 0.754 & 0.884 & 0.936 & 0.587 & 0.878 \\
+TabMlp & 0.693 & 0.750 & 0.988 & 0.990 & 0.851 & 0.887 \\
+\quad matched & 0.490 & 0.457 & 0.970 & 0.960 & 0.679 & 0.655 \\
+TabResnet & 0.695 & 0.749 & 0.994 & 0.993 & 0.859 & 0.886 \\
+\quad matched & 0.559 & 0.471 & 0.988 & 0.968 & 0.734 & 0.667 \\
+\quad len.\,$\times$\,start & 0.547 & 0.370 & 0.991 & 0.972 & 0.732 & 0.602 \\
+Supervised head & 0.852 & -- & 0.726 & -- & 0.859 & -- \\
+\quad matched & 0.615 & -- & 0.333 & -- & 0.615 & -- \\
+\midrule
+Length only & 0.952 & 0.941 & 0.967 & 0.969 & 0.967 & 0.969 \\
+\bottomrule
+\end{tabular}
+\alt{Table of AUROC on DataReplay, DoSRandom and DoSDisruptive at windows of 32 and 5 messages. Length only scores 0.94 to 0.97 on all three. Reconstruction scores are 0.39 to 0.75 raw and 0.46 to 0.58 length-matched on DataReplay, 0.60 to 0.89 raw and 0.65 to 0.76 matched on DoSDisruptive, and 0.96 to 1.00 on DoSRandom either way. The supervised head scores 0.73 to 0.86 raw and 0.33 to 0.61 length-matched.}
+\caption{Rotating attacks vs.\ benign: test window AUROC, mean over seeds 0--3 (sd $<0.055$; supervised DoSRandom
+0.071, 0.187, DoSDisruptive matched 0.062). One-class: one-class ConvAE; Mahal.: Mahalanobis; TabMlp, TabResnet:
+masked reconstruction; matched: length-matched; len.\,$\times$\,start: length\,$\times$\,link-start matched;
+supervised: only senders in both test splits for both classes; --: n/a.}
+\label{tab:other}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/length_confound.pdf}
+\alt{Dot plot of window AUROC at T 32 for four attacks. Length only scores 0.56 on GridSybil and 0.95 to 0.97 on
+DataReplay, DoSRandom and DoSDisruptive. TabResnet masked reconstruction scores 0.70, 0.70, 0.99 and 0.86 raw and
+0.68, 0.56, 0.99 and 0.73 length-matched. A dashed line marks chance at 0.5.}
+\caption{Length confound at $T{=}32$: window AUROC of length only and one-class TabResnet masked reconstruction, raw and length-matched, mean over seeds 0--3.}
+\label{fig:confound}
+\end{figure}
+
+\begin{table*}[t]
+\centering
+\small
+\setlength{\tabcolsep}{2.6pt}
+\begin{tabular}{@{}lcccccccccccccccc@{}}
+\toprule
+& \makebox[0pt][l]{GridSybil} & & & & \makebox[0pt][l]{DataReplay} & & & & \makebox[0pt][l]{DoSRandom} & & & & \makebox[0pt][l]{DoSDisruptive} & & &\\
+Score & AP & 0.1\% & 1\% & 5\% & AP & 0.1\% & 1\% & 5\% & AP & 0.1\% & 1\% & 5\% & AP & 0.1\% & 1\% & 5\%\\
+\midrule
+Length & .367 & .000 & .000 & .000 & .934 & .000 & .000 & .000 & .981 & .000 & .000 & .000 & .981 & .000 & .000 & .000 \\
+F2MD & .794 & .525 & .676 & .700 & .715 & .260 & .355 & .355 & .959 & .791 & .823 & .823 & .891 & .476 & .531 & .531 \\
+ConvAE & .630 & .120 & .185 & .302 & .493 & .009 & .022 & .040 & .990 & .457 & .723 & .857 & .856 & .085 & .174 & .264 \\
+TabResnet & .566 & .044 & .131 & .247 & .728 & .022 & .058 & .139 & .998 & .613 & .889 & .970 & .950 & .183 & .325 & .449 \\
+Clean init. & .753 & .129 & .225 & .440 & .873 & .023 & .101 & .368 & .998 & .421 & .828 & .978 & .965 & .112 & .247 & .529 \\
+Clean kNN & .869 & .540 & .620 & .710 & .839 & .008 & .058 & .302 & .988 & .093 & .338 & .873 & .948 & .053 & .142 & .435 \\
+Mix10 kNN & .579 & .002 & .032 & .201 & .589 & .002 & .011 & .061 & .628 & .000 & .001 & .006 & .740 & .000 & .003 & .037 \\
+Mix10 init. & .585 & .007 & .055 & .219 & .635 & .001 & .008 & .060 & .814 & .000 & .000 & .010 & .781 & .000 & .001 & .018 \\
+\midrule
+Diagnostic (1\%) & \makebox[0pt][l]{\textbf{Within}} & & \makebox[0pt][l]{Pooled} & & \makebox[0pt][l]{\textbf{Within}} & & \makebox[0pt][l]{Pooled} & & \makebox[0pt][l]{\textbf{Within}} & & \makebox[0pt][l]{Pooled} & & \makebox[0pt][l]{\textbf{Within}} & & \makebox[0pt][l]{Pooled} & \\
+Base & \makebox[0pt][l]{\textbf{0.000}} & & \makebox[0pt][l]{0.014} & & \makebox[0pt][l]{\textbf{0.000}} & & \makebox[0pt][l]{0.000} & & \makebox[0pt][l]{\textbf{0.000}} & & \makebox[0pt][l]{0.176} & & \makebox[0pt][l]{\textbf{0.000}} & & \makebox[0pt][l]{0.180} & \\
+Base + ConvAE & \makebox[0pt][l]{\textbf{0.192}} & & \makebox[0pt][l]{0.190} & & \makebox[0pt][l]{\textbf{0.172}} & & \makebox[0pt][l]{0.165} & & \makebox[0pt][l]{\textbf{0.987}} & & \makebox[0pt][l]{0.987} & & \makebox[0pt][l]{\textbf{0.560}} & & \makebox[0pt][l]{0.559} & \\
+Base + kNN & \makebox[0pt][l]{\textbf{0.624}} & & \makebox[0pt][l]{0.622} & & \makebox[0pt][l]{\textbf{0.442}} & & \makebox[0pt][l]{0.439} & & \makebox[0pt][l]{\textbf{0.986}} & & \makebox[0pt][l]{0.987} & & \makebox[0pt][l]{\textbf{0.654}} & & \makebox[0pt][l]{0.653} & \\
+\bottomrule
+\end{tabular}
+\alt{Length has zero recall at every budget. At one percent false positives, mean within-fold Base recall is zero for all attacks. Adding ConvAE raises it to 0.987 on DoSRandom.}
+\caption{Average precision and retrospective recall at $T{=}32$. Attack prevalence is 31.8\% (GridSybil), 55.9\% (DataReplay) and 76.9\% (each DoS). ConvAE and TabResnet use reconstruction (four seeds), TimesNet uses kNN-5 (three). Init. uses random weights. Mix10 uses 10\% attacks. Diagnostics below the rule use a 1\% false-positive cap. \textbf{Within} averages recall over five folds. Pooled combines scores before thresholding. Base uses length and link start.}
+\label{tab:op}
+\end{table*}
+\subsubsection{RQ1.} Length alone reaches 0.941--0.969 AUROC (Table~\ref{tab:other}, Figure~\ref{fig:confound}). At $T{=}32$ every rotating attack window starts a link, compared with 80.1\% of benign windows. Holding length and start fixed, one-class ConvAE reconstruction scores 0.500 on DataReplay, 0.992 on DoSRandom and 0.717 on DoSDisruptive. Singletons carry 70\% of DataReplay and 89\% of DoS weight in Eq.~(\ref{eq:lm}). On DoSDisruptive, reconstruction scores 0.681 on singletons and 0.990 for $n\ge2$ (only 11\% of positives).
+
+Adding reconstruction to the supervised diagnostic raises out-of-fold AUROC from 0.959 to 0.962 on DataReplay, 0.972 to 1.000 on DoSRandom (rounded) and 0.972 to 0.987 on DoSDisruptive. At a 1\% cap, mean within-fold recall for length and link start is zero on all four attacks. Adding reconstruction raises it to 0.987 on DoSRandom but only 0.172 on DataReplay.
+
+\subsubsection{Practical thresholds.} At $T{=}32$, 3,107 of 60,142 benign windows (5.17\%, sender interval 4.83--5.52\%) tie at the maximum length score. The rate is 5.39\% in 0709 but 4.29\% in 1416, where a singleton alarm fits the 5\% budget. Thus length alone has zero recall at all three budgets in Table~\ref{tab:op}. We keep ties intact and report maximum test recall within each budget. This retrospective bound uses test labels. We also select thresholds on validation windows, benign for clean runs and mixed for Mix10. At the 99th percentile, GridSybil recall and realized test false-positive rate are 0.674 and 0.89\% for F2MD versus 0.621 and 1.02\% for trained TimesNet. Calibration can miss the target. At a strict 1\% test cap, F2MD also has higher recall (0.676 vs.\ 0.620) despite lower AUROC. We compute area under the precision--recall curve as non-interpolated average precision (AP).
+
+\subsubsection{Simple baselines.} On GridSybil at $T{=}32$, F2MD reaches 0.842 AUROC [0.832, 0.853] and 0.845 length-matched. Its benign-validation 95th percentile gives 0.700 test recall at 4.3\% false positives. The residual reaches 0.790 AUROC (0.821 matched). Raw-window kNN-5 reaches 0.636 and Isolation Forest 0.430. F2MD and the residual exceed one-class reconstruction (0.734), while raw kNN and Isolation Forest score lower.
+\begin{table}[t]
+\centering
+\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Model (score) & Ghost windows & Own track \\
+\midrule
+One-class ConvAE (recon.) & 0.702--0.841 & 0.489--0.561 \\
+TabResnet (masked recon.) & 0.623--0.745 & 0.489--0.555 \\
+Unlabeled ConvAE (recon.) & 0.481--0.667 & 0.484--0.554 \\
+Supervised ConvAE (head) & 0.999 & 0.644 \\
+TimesNet, pretrained (kNN-5) & 0.964 & 0.571 \\
+TimesNet, random-init (kNN-5) & 0.907 & 0.575 \\
+F2MD checks & 0.919--0.931 & 0.491--0.496 \\
+Kinematic residual & 0.863--0.876 & 0.504--0.508 \\
+Length only & 0.561 & 0.551 \\
+\bottomrule
+\end{tabular}
+\alt{Table of GridSybil AUROC on ghost windows only and on the attacker's own track only. Ghost-window AUROC is 0.62 to 0.84 for the one-class ConvAE and TabResnet, 0.48 to 0.67 for the unlabeled ConvAE, 0.96 for pretrained TimesNet and 0.999 for the supervised head. Own-track AUROC is 0.48 to 0.58 for every one-class and unlabeled model, 0.49 to 0.51 for the F2MD checks and the kinematic residual (ghost windows 0.86 to 0.93), and 0.64 for the supervised head, the only model clearly above length only at 0.55.}
+\caption{GridSybil AUROC. Each row uses the same benign negatives for both targets. Negatives differ across training regimes. Ranges cover all six sizes for reconstruction and $T{=}32,5$ for F2MD and the residual. Single values use $T{=}32$ (four supervised seeds, three TimesNet seeds).}
+\label{tab:ghost}
+\end{table}
+
+\subsubsection{RQ2.} One-class ConvAE GridSybil AUROC ranges from 0.657 to 0.782. Length matching changes it by at most 0.01 (Table~\ref{tab:gridsybil}). Ghost windows are easier to detect than genuine tracks (Table~\ref{tab:ghost}).
+At $T{=}32$, genuine-track AUROC is 0.556 [0.527, 0.586] for ConvAE and 0.571 [0.545, 0.596] for pretrained TimesNet kNN-5. Both intervals exclude chance, yet pretraining adds little here relative to random features (paired difference $-0.004$ [$-0.011$, 0.003]).
+
+\subsubsection{Unit of analysis.} We average window scores within each link or directly within each physical sender and period, then give each unit one vote. On GridSybil, ConvAE AUROC is 0.734 per window, 0.718 per link and 0.933 per sender. TimesNet kNN-5 gives 0.885, 0.882 and 0.995. Sender pooling combines evidence across receivers and ghosts for 172 attackers and 525 benign senders. This privileged pooling also raises length-only AUROC to 0.666.
+
+\subsubsection{TimesNet.} With clean training, pretraining improves GridSybil AUROC over random initialization by 0.044, 0.051 and 0.060 for 5, 10 and 20 neighbors. It lowers AUROC on each rotating attack at every neighborhood size and seed. The random encoder retains substantial signal.
+\begin{table}[t]
+\centering
+\small
+\setlength{\tabcolsep}{1.4pt}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Score & GridSybil & DataRepl. & DoSRand. & DoSDisr. \\
+\midrule
+\textit{Clean} & & & & \\
+kNN-5 & $.885{\pm}.001$ & $.836{\pm}.006$ & $.975{\pm}.007$ & $.862{\pm}.004$ \\
+Mahal. & $.879{\pm}.002$ & $.946{\pm}.002$ & $.976{\pm}.014$ & $.965{\pm}.010$ \\
+Recon. & $.741{\pm}.001$ & $.485{\pm}.001$ & $.549{\pm}.001$ & $.549{\pm}.001$ \\
+Init. kNN-5 & $.840{\pm}.001$ & $.870{\pm}.003$ & $.993{\pm}.001$ & $.906{\pm}.005$ \\
+\midrule
+\textit{Mix10} & & & & \\
+kNN-5 & $.782{\pm}.005$ & $.530{\pm}.005$ & $.233{\pm}.044$ & $.419{\pm}.021$ \\
+Mahal. & $.750{\pm}.015$ & $.861{\pm}.008$ & $.272{\pm}.069$ & $.701{\pm}.030$ \\
+Recon. & $.678{\pm}.001$ & $.448{\pm}.001$ & $.551{\pm}.002$ & $.551{\pm}.002$ \\
+Init. kNN-5 & $.772{\pm}.002$ & $.620{\pm}.001$ & $.697{\pm}.017$ & $.565{\pm}.006$ \\
+\bottomrule
+\end{tabular}
+\alt{Under Mix10, kNN-5 AUROC falls for all four attacks. On DataReplay, Mahalanobis reaches 0.861 while kNN-5 reaches 0.530.}
+\caption{TimesNet window AUROC at $T{=}32$ (mean $\pm$ sample SD, seeds 0--2). Mix10 uses the column attack for contamination. Init. uses random weights. For 70--89\% of rotating windows, reconstruction uses a validation median because only one message is available.}
+\label{tab:timesnet}
+\end{table}
+
+\subsubsection{RQ3.} One-class ConvAE AUROC rises from 0.657 to 0.782 as $T$ falls (Table~\ref{tab:gridsybil}). Short windows give long links more votes. Architecture, training budget and test populations also vary. At $T{=}64$ and 48 the unlabeled ConvAE ranks below chance with about 64\% attacks in training, violating the rare-anomaly assumption \cite{ruff2021unifying}.
+
+\subsubsection{Paired controls.} On the fixed GridSybil links, mean reconstruction AUROC ranged from 0.654 to 0.659 across six caps ($T{=}5$--64). The paired $T{=}5$ minus $T{=}64$ difference was $-0.001$ [$-0.014$, 0.011]. On identical $T{=}32$ test windows with shared benign training normalization, reconstruction scored 0.678 for benign-only training, 0.605 for mixed training and 0.608 with supervision. Benign-only minus mixed was 0.073 [0.066, 0.080]. The supervised reconstruction gain over mixed was 0.003 with an interval spanning zero. The head scored 0.916.
+
+\subsubsection{Transfer stability.} The initial comparison included 130 benign and 43 DoSRandom sender keys assigned to validation for the original head. We restricted both classes to the intersection of test splits, excluding all training and validation keys from both pipelines. On 45,448 benign and 152,596 DoSRandom windows, raw AUROC was $0.726\pm0.071$ for the original head (four seeds) and $0.322\pm0.038$ for the fixed-budget head (three). Training membership, scaling, update budget and checkpoint selection changed together.
+
+\subsubsection{Random features.} A Gaussian projection of masked inputs to 128 dimensions scored 0.763 with cosine kNN-5 on the same 200,000 reference rows as TimesNet (random 0.840, pretrained 0.885). Different scaling limits architectural attribution.
+
+\subsubsection{Contamination.} Mix10 lowered kNN-5 AUROC in every seed (Table~\ref{tab:timesnet}). Mean paired losses were 0.103 on GridSybil, 0.305 on DataReplay, 0.743 on DoSRandom and 0.443 on DoSDisruptive. For seeds 1--2, we varied the bank and encoder independently (Table~\ref{tab:bank}). On DoSRandom, switching from a mixed to a benign bank raised AUROC from 0.245 to 0.988 with the mixed encoder and from 0.243 to 0.977 with the clean encoder. Both banks held 200,000 training windows. Selecting benign references required labels.
+\begin{table}[t]
+\centering
+\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+ & \makebox[0pt][l]{\makebox[33pt]{Clean encoder}} & & \makebox[0pt][l]{\makebox[33pt]{Mix10 encoder}} &\\
+Attack & Clean & Mixed & Clean & Mixed\\
+\midrule
+GridSybil & 0.884 & 0.779 & 0.881 & 0.783 \\
+DataReplay & 0.834 & 0.528 & 0.835 & 0.533 \\
+DoSRandom & 0.977 & 0.243 & 0.988 & 0.245 \\
+DoSDisruptive & 0.864 & 0.395 & 0.908 & 0.407 \\
+\bottomrule
+\end{tabular}
+\alt{The clean bank gives higher AUROC for both encoders on every attack. The largest difference occurs on DoSRandom.}
+\caption{Mean kNN-5 AUROC for seeds 1--2. Within each encoder, columns identify the reference bank. For the Mix10 encoder, paired 95\% intervals for clean minus mixed bank AUROC are [0.087, 0.108], [0.290, 0.314], [0.730, 0.755] and [0.486, 0.516] in row order. These condition on both fitted seeds.}
+\label{tab:bank}
+\end{table}
+\subsubsection{Receiver-only grouping.} Receivers cannot use simulator IDs to separate vehicles sharing pseudonym 1. Regrouping GridSybil by receiver trace and pseudonym in each split and refitting changed supervised AUROC from 0.910 to 0.904 and mixed reconstruction from 0.513 to 0.520. Window counts changed. Separate replays exclude cross-partition collisions. Clean TimesNet and one-class ConvAE remain untested under this grouping, so rankings may change.

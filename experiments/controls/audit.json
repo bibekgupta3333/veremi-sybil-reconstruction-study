@@ -1,0 +1,1129 @@
+{
+  "hashes": {
+    "paired.npz": "140f09db7c1014d12fa2511428e91f34147b0729ff54f67496e3f2d1243244b0",
+    "replay.npz": "8c61472bcfbb6c37dcc0554de14844852c1ca26e58dbb9142781db514cfbd353",
+    "worker.py": "036106c3d7e27db46c827112dc387318f127792a4132c4409ae65845bf75c18f",
+    "task/autoencoder_st_t32/model.py": "0ea36c76b63bd82a061e1ec623f5e812ef03be39a52826d7b56501b426c7ed97",
+    "task/autoencoder_st_t32/config.py": "3a7284bf37d50bd7d155429ff329cd30f8d55dc36962232c23731de1330bab32"
+  },
+  "replay": {
+    "outside_cohort_links": 271,
+    "oracle_train_mixed_labels": 0,
+    "oracle_test_mixed_labels": 0,
+    "oracle_val_mixed_labels": 0,
+    "cross_fold_keys": 3989,
+    "train_merged_keys": 5132,
+    "observable_train_mixed_labels": 0,
+    "test_merged_keys": 1085,
+    "observable_test_mixed_labels": 0,
+    "val_merged_keys": 1084,
+    "observable_val_mixed_labels": 0,
+    "oracle_train_gridsybil": 229080,
+    "oracle_train_benign": 125749,
+    "oracle_test_benign": 15518,
+    "oracle_val_benign": 15893,
+    "observable_train_gridsybil": 208490,
+    "observable_train_benign": 125749,
+    "observable_test_benign": 15518,
+    "observable_val_benign": 15893,
+    "oracle_test_gridsybil": 28087,
+    "oracle_val_gridsybil": 28374,
+    "observable_test_gridsybil": 26930,
+    "observable_val_gridsybil": 27154,
+    "oracle": {
+      "mean": [
+        484.5944669941983,
+        643.3734707735132,
+        476.0815698808354,
+        646.3455456941579,
+        0.01614541811101859,
+        0.11901333888505494,
+        -0.027705948007650326,
+        0.21857839166685017,
+        0.0006530291540364388,
+        -0.016226850239934313,
+        171.72803654037133,
+        -0.251608461389941,
+        -0.11485648077637248
+      ],
+      "std": [
+        468.09499369184516,
+        423.62229751486956,
+        392.09265164090505,
+        302.4050370843873,
+        5.029395530544259,
+        5.864329398073138,
+        7.065340186297391,
+        8.174268981578246,
+        0.9508088723020329,
+        1.2661926492776485,
+        397.4542178571837,
+        1.7400395046887667,
+        0.6419888303909254
+      ],
+      "train_rows": 5609563
+    },
+    "observable": {
+      "mean": [
+        484.5944669941983,
+        643.3734707735132,
+        476.0815698808354,
+        646.3455456941579,
+        0.01614541811101839,
+        0.1190133388850524,
+        -0.027705948007650295,
+        0.2185783916668528,
+        0.0006530291540364388,
+        -0.01622685023993443,
+        171.72803654037133,
+        -0.2516084613899412,
+        -0.22437511834643015
+      ],
+      "std": [
+        468.0949936918447,
+        423.62229751486956,
+        392.09265164090505,
+        302.4050370843873,
+        5.029395530544259,
+        5.864329398073135,
+        7.065340186297392,
+        8.174268981578246,
+        0.9508088723020329,
+        1.2661926492776485,
+        397.45421785718366,
+        1.7400395046887667,
+        0.908773854567513
+      ],
+      "train_rows": 5609563
+    }
+  },
+  "population": {
+    "manifest": "d716d2881b39c2f8bd0a917ca8eeb728069bd8bc78b1f219af18224d9d524f3f",
+    "train_benign": {
+      "windows": 502773,
+      "links": 401986,
+      "vehicles": 4206,
+      "rows": 8365846,
+      "order": "9fdf60c22ec02e9e392c8c03c121879bb4ec26c9089c391adfe20ee492a973a0"
+    },
+    "train_gridsybil": {
+      "windows": 229080,
+      "links": 183056,
+      "vehicles": 1382,
+      "rows": 3515187,
+      "order": "8e8e99c2fa0baefa72c208d462f0ded6c05b637013a933263e3fd6c513b6438f"
+    },
+    "val_benign": {
+      "windows": 65313,
+      "links": 52108,
+      "vehicles": 524,
+      "rows": 1083336,
+      "order": "80dfd2ea71c9ea6e9ee5fd81f786a5591ffdd492241335c8fe3d2a3707a093f6"
+    },
+    "val_gridsybil": {
+      "windows": 28374,
+      "links": 22305,
+      "vehicles": 172,
+      "rows": 443305,
+      "order": "0dab5d7044401e18c89791e8a0c85c4bf1e29cb596f4484d34b6027b8057e0e2"
+    },
+    "test_benign": {
+      "windows": 60142,
+      "links": 48188,
+      "vehicles": 525,
+      "rows": 996650,
+      "order": "081c8f4e000b7b50b5bcb5965b3817a17f607345144b838d0e37cc0a7de48ecb"
+    },
+    "test_gridsybil": {
+      "windows": 28087,
+      "links": 23166,
+      "vehicles": 172,
+      "rows": 405921,
+      "order": "cb54dffb964c81434c67b970a140a75bc66ce6bf709307af2a74cb95270a960d"
+    },
+    "test_datareplay": {
+      "windows": 76283,
+      "links": 76283,
+      "vehicles": 173,
+      "rows": 114133,
+      "order": "5a6163f40e89939b587d4b06fd7ae223a904742b2ca6b718f7031e6f769f2ff0"
+    },
+    "test_dosrandom": {
+      "windows": 199834,
+      "links": 199834,
+      "vehicles": 173,
+      "rows": 227491,
+      "order": "99fcbddb37d2be4b3cc879c48b829d5fb98cffbe40a9d82646624ffe700bc72d"
+    },
+    "test_dosdisruptive": {
+      "windows": 199826,
+      "links": 199826,
+      "vehicles": 173,
+      "rows": 227491,
+      "order": "aa56f4939720a79009545fe276135846e8a6f89a3715099c8c091123d8d04900"
+    }
+  },
+  "run0": {
+    "seed": 0,
+    "steps": 4096,
+    "batch": 512,
+    "env": {
+      "python": "3.10.18",
+      "torch": "2.4.0+cu124",
+      "numpy": "1.25.2",
+      "cuda": "12.4",
+      "gpu": "NVIDIA A100-SXM4-40GB",
+      "cudnn": 90100
+    },
+    "models": {
+      "common_clean": {
+        "history": [
+          0.35774245858192444,
+          0.23302097618579865,
+          0.2069479525089264,
+          0.192392960190773,
+          0.1819455921649933,
+          0.17323724925518036,
+          0.16615387797355652,
+          0.1605997532606125
+        ],
+        "settings": {
+          "seq_len": 32,
+          "n_features": 13,
+          "latent_dim": 16,
+          "head_hidden": 32,
+          "head_dropout": 0.2
+        },
+        "regime": "clean",
+        "train": 502773,
+        "benign": 502773
+      },
+      "common_mixed": {
+        "history": [
+          0.5777846574783325,
+          0.3661993443965912,
+          0.3301646113395691,
+          0.30343562364578247,
+          0.2925299406051636,
+          0.2705841064453125,
+          0.25862830877304077,
+          0.25846076011657715
+        ],
+        "settings": {
+          "seq_len": 32,
+          "n_features": 13,
+          "latent_dim": 16,
+          "head_hidden": 32,
+          "head_dropout": 0.2
+        },
+        "regime": "mixed",
+        "train": 731853,
+        "benign": 502773
+      },
+      "common_supervised": {
+        "history": [
+          1.176565408706665,
+          0.8423817157745361,
+          0.7821324467658997,
+          0.7476124167442322,
+          0.726241946220398,
+          0.7098458409309387,
+          0.6929398775100708,
+          0.7049795985221863
+        ],
+        "settings": {
+          "seq_len": 32,
+          "n_features": 13,
+          "latent_dim": 16,
+          "head_hidden": 32,
+          "head_dropout": 0.2
+        },
+        "regime": "supervised",
+        "train": 731853,
+        "benign": 502773
+      },
+      "prefix5": {
+        "history": [
+          0.18984703719615936,
+          0.08121249079704285,
+          0.06824736297130585,
+          0.06164098158478737,
+          0.056444767862558365,
+          0.053531404584646225,
+          0.05091194435954094,
+          0.04893999919295311
+        ],
+        "settings": {
+          "seq_len": 64,
+          "n_features": 13,
+          "latent_dim": 16,
+          "head_hidden": 32,
+          "head_dropout": 0.2
+        },
+        "regime": "clean",
+        "train": 401986,
+        "benign": 401986
+      },
+      "prefix10": {
+        "history": [
+          0.2856083810329437,
+          0.14857804775238037,
+          0.13334953784942627,
+          0.1258375346660614,
+          0.11989301443099976,
+          0.11577285826206207,
+          0.1118198111653328,
+          0.10816968232393265
+        ],
+        "settings": {
+          "seq_len": 64,
+          "n_features": 13,
+          "latent_dim": 16,
+          "head_hidden": 32,
+          "head_dropout": 0.2
+        },
+        "regime": "clean",
+        "train": 401986,
+        "benign": 401986
+      },
+      "prefix20": {
+        "history": [
+          0.3447296619415283,
+          0.2170356810092926,
+          0.1872105896472931,
+          0.16520453989505768,
+          0.15308959782123566,
+          0.14675560593605042,
+          0.14230647683143616,
+          0.13799655437469482
+        ],
+        "settings": {
+          "seq_len": 64,
+          "n_features": 13,
+          "latent_dim": 16,
+          "head_hidden": 32,
+          "head_dropout": 0.2
+        },
+        "regime": "clean",
+        "train": 401986,
+        "benign": 401986
+      },
+      "prefix32": {
+        "history": [
+          0.3596329092979431,
+          0.23599296808242798,
+          0.20682178437709808,
+          0.18714000284671783,
+          0.173842653632164,
+          0.16561970114707947,
+          0.15991471707820892,
+          0.15418849885463715
+        ],
+        "settings": {
+          "seq_len": 64,
+          "n_features": 13,
+          "latent_dim": 16,
+          "head_hidden": 32,
+          "head_dropout": 0.2
+        },
+        "regime": "clean",
+        "train": 401986,
+        "benign": 401986
+      },
+      "prefix48": {
+        "history": [
+          0.3727399408817291,
+          0.24147799611091614,
+          0.21155904233455658,
+          0.194620281457901,
+          0.18378818035125732,
+          0.17779363691806793,
+          0.17297208309173584,
+          0.16833454370498657
+        ],
+        "settings": {
+          "seq_len": 64,
+          "n_features": 13,
+          "latent_dim": 16,
+          "head_hidden": 32,
+          "head_dropout": 0.2
+        },
+        "regime": "clean",
+        "train": 401986,
+        "benign": 401986
+      },
+      "prefix64": {
+        "history": [
+          0.3859076201915741,
+          0.2534462511539459,
+          0.22345678508281708,
+          0.2053626924753189,
+          0.1936998814344406,
+          0.18675990402698517,
+          0.18186452984809875,
+          0.17736896872520447
+        ],
+        "settings": {
+          "seq_len": 64,
+          "n_features": 13,
+          "latent_dim": 16,
+          "head_hidden": 32,
+          "head_dropout": 0.2
+        },
+        "regime": "clean",
+        "train": 401986,
+        "benign": 401986
+      },
+      "oracle_mixed": {
+        "history": [
+          0.38772091269493103,
+          0.23106831312179565,
+          0.2009183019399643,
+          0.18720324337482452,
+          0.1808008998632431,
+          0.17535613477230072,
+          0.1711975336074829,
+          0.16764315962791443
+        ],
+        "settings": {
+          "seq_len": 32,
+          "n_features": 13,
+          "latent_dim": 16,
+          "head_hidden": 32,
+          "head_dropout": 0.2
+        },
+        "regime": "mixed",
+        "train": 354829,
+        "benign": 125749
+      },
+      "oracle_supervised": {
+        "history": [
+          0.6765008568763733,
+          0.4653581976890564,
+          0.4303416609764099,
+          0.41508251428604126,
+          0.40709033608436584,
+          0.3974364399909973,
+          0.3944835066795349,
+          0.38811632990837097
+        ],
+        "settings": {
+          "seq_len": 32,
+          "n_features": 13,
+          "latent_dim": 16,
+          "head_hidden": 32,
+          "head_dropout": 0.2
+        },
+        "regime": "supervised",
+        "train": 354829,
+        "benign": 125749
+      },
+      "observable_mixed": {
+        "history": [
+          0.3781827688217163,
+          0.22964327037334442,
+          0.19973255693912506,
+          0.18803921341896057,
+          0.17801843583583832,
+          0.17545783519744873,
+          0.17042842507362366,
+          0.16606925427913666
+        ],
+        "settings": {
+          "seq_len": 32,
+          "n_features": 13,
+          "latent_dim": 16,
+          "head_hidden": 32,
+          "head_dropout": 0.2
+        },
+        "regime": "mixed",
+        "train": 334239,
+        "benign": 125749
+      },
+      "observable_supervised": {
+        "history": [
+          0.7018169164657593,
+          0.49492934346199036,
+          0.4538086950778961,
+          0.4387221038341522,
+          0.42683401703834534,
+          0.42261794209480286,
+          0.41602393984794617,
+          0.41312938928604126
+        ],
+        "settings": {
+          "seq_len": 32,
+          "n_features": 13,
+          "latent_dim": 16,
+          "head_hidden": 32,
+          "head_dropout": 0.2
+        },
+        "regime": "supervised",
+        "train": 334239,
+        "benign": 125749
+      }
+    },
+    "elapsed": 504.245486762,
+    "peak": 7236399104
+  },
+  "receipt0": {
+    "common_clean.pt": "8490125919c237edbea6bfc5536371e3c84e7b6d7a83684b51387689c02d369a",
+    "common_mixed.pt": "8213eb9ea368e5f938dba38d12e01429a849a1f7fea20007c8ae451a6610c0a9",
+    "common_supervised.pt": "f8b67a96b5cdd76acd1b3318d70deef55bc595f319ae39e14fba10ee7715e83c",
+    "observable_mixed.pt": "ace1e02b8317e8f8d1fe1657d455594233378bd72cfbeee6eb6c25c97de982b6",
+    "observable_supervised.pt": "5b026e86811a0f21044836e43af5a59e09e51e0ceabb62fbbeb67f8da8ee08bb",
+    "oracle_mixed.pt": "cce4c5d14fb0c98269f705766bc93f203b04d02201cbabf4d2bcb98e3aad2466",
+    "oracle_supervised.pt": "7a372d4078665c0ff69a40e9d21c697f2845f368d60d6195824d89ed7900bd9a",
+    "prefix10.pt": "863fe789ec53b37643a4a1a2b682a0761ba0c7c5e0ceffa8880d2376ecf451c2",
+    "prefix20.pt": "9ad8790f30578000142c81bcc370bf4dea2c0f160f61ad2cca5a5206c8068b68",
+    "prefix32.pt": "efb572219041f0a76852fc2016d01ba22e685388f74db5158ed715548ddc42a4",
+    "prefix48.pt": "b71e6a9af0ba9d537d27fead973a3861bac05f65d13024f638b18d2a106759d2",
+    "prefix5.pt": "d05986ee052165d5974d451bbca4c78f6bc023c7a9b2f49421827d70a6ca1ccb",
+    "prefix64.pt": "e181e8ad09015d00d0abc7e4f75922427b5203393f49d7e1797207be6741e50d",
+    "projection.npy": "ab7abd8238497c3cbb3802252bf2a608a749cadb223d6f4e9a0fb347ad2218ae",
+    "scores.npz": "63bc8a94f284f4f4def7b8df3f6e8095dd9c8bc1264a7198ed1f6997a2a31aaf",
+    "run.json": "92b055c960e4262b605da8964a39e3bb3e4948451330d91eb76a01f7d30c6e1b"
+  },
+  "run1": {
+    "seed": 1,
+    "steps": 4096,
+    "batch": 512,
+    "env": {
+      "python": "3.10.18",
+      "torch": "2.4.0+cu124",
+      "numpy": "1.25.2",
+      "cuda": "12.4",
+      "gpu": "NVIDIA A100-SXM4-40GB",
+      "cudnn": 90100
+    },
+    "models": {
+      "common_clean": {
+        "history": [
+          0.34451016783714294,
+          0.22673727571964264,
+          0.19662509858608246,
+          0.18215444684028625,
+          0.17113159596920013,
+          0.16399052739143372,
+          0.15923798084259033,
+          0.15621037781238556
+        ],
+        "settings": {
+          "seq_len": 32,
+          "n_features": 13,
+          "latent_dim": 16,
+          "head_hidden": 32,
+          "head_dropout": 0.2
+        },
+        "regime": "clean",
+        "train": 502773,
+        "benign": 502773
+      },
+      "common_mixed": {
+        "history": [
+          0.579870343208313,
+          0.3682318329811096,
+          0.3320816159248352,
+          0.2959141135215759,
+          0.27891793847084045,
+          0.27773311734199524,
+          0.26958388090133667,
+          0.24563999474048615
+        ],
+        "settings": {
+          "seq_len": 32,
+          "n_features": 13,
+          "latent_dim": 16,
+          "head_hidden": 32,
+          "head_dropout": 0.2
+        },
+        "regime": "mixed",
+        "train": 731853,
+        "benign": 502773
+      },
+      "common_supervised": {
+        "history": [
+          1.1630223989486694,
+          0.8388655185699463,
+          0.7834126949310303,
+          0.7396742105484009,
+          0.7212857007980347,
+          0.7190313935279846,
+          0.7025624513626099,
+          0.682377278804779
+        ],
+        "settings": {
+          "seq_len": 32,
+          "n_features": 13,
+          "latent_dim": 16,
+          "head_hidden": 32,
+          "head_dropout": 0.2
+        },
+        "regime": "supervised",
+        "train": 731853,
+        "benign": 502773
+      },
+      "prefix5": {
+        "history": [
+          0.19403409957885742,
+          0.08117073029279709,
+          0.06752292066812515,
+          0.06179129332304001,
+          0.0575864277780056,
+          0.05337096378207207,
+          0.04957881569862366,
+          0.04766242951154709
+        ],
+        "settings": {
+          "seq_len": 64,
+          "n_features": 13,
+          "latent_dim": 16,
+          "head_hidden": 32,
+          "head_dropout": 0.2
+        },
+        "regime": "clean",
+        "train": 401986,
+        "benign": 401986
+      },
+      "prefix10": {
+        "history": [
+          0.2692725658416748,
+          0.1416509598493576,
+          0.12690208852291107,
+          0.11916777491569519,
+          0.11418428272008896,
+          0.1095130518078804,
+          0.10624131560325623,
+          0.10316600650548935
+        ],
+        "settings": {
+          "seq_len": 64,
+          "n_features": 13,
+          "latent_dim": 16,
+          "head_hidden": 32,
+          "head_dropout": 0.2
+        },
+        "regime": "clean",
+        "train": 401986,
+        "benign": 401986
+      },
+      "prefix20": {
+        "history": [
+          0.3416520953178406,
+          0.20801891386508942,
+          0.1787574142217636,
+          0.1642003208398819,
+          0.15636049211025238,
+          0.1495981067419052,
+          0.14488962292671204,
+          0.14080673456192017
+        ],
+        "settings": {
+          "seq_len": 64,
+          "n_features": 13,
+          "latent_dim": 16,
+          "head_hidden": 32,
+          "head_dropout": 0.2
+        },
+        "regime": "clean",
+        "train": 401986,
+        "benign": 401986
+      },
+      "prefix32": {
+        "history": [
+          0.36065590381622314,
+          0.23320236802101135,
+          0.207535520195961,
+          0.1879490613937378,
+          0.17539536952972412,
+          0.16634094715118408,
+          0.16171881556510925,
+          0.15695670247077942
+        ],
+        "settings": {
+          "seq_len": 64,
+          "n_features": 13,
+          "latent_dim": 16,
+          "head_hidden": 32,
+          "head_dropout": 0.2
+        },
+        "regime": "clean",
+        "train": 401986,
+        "benign": 401986
+      },
+      "prefix48": {
+        "history": [
+          0.3733656108379364,
+          0.2395428866147995,
+          0.20939895510673523,
+          0.1932142674922943,
+          0.18457117676734924,
+          0.17750592529773712,
+          0.1734534204006195,
+          0.16880953311920166
+        ],
+        "settings": {
+          "seq_len": 64,
+          "n_features": 13,
+          "latent_dim": 16,
+          "head_hidden": 32,
+          "head_dropout": 0.2
+        },
+        "regime": "clean",
+        "train": 401986,
+        "benign": 401986
+      },
+      "prefix64": {
+        "history": [
+          0.38705626130104065,
+          0.25016146898269653,
+          0.21870873868465424,
+          0.20246434211730957,
+          0.1924193799495697,
+          0.18544301390647888,
+          0.18090829253196716,
+          0.176468163728714
+        ],
+        "settings": {
+          "seq_len": 64,
+          "n_features": 13,
+          "latent_dim": 16,
+          "head_hidden": 32,
+          "head_dropout": 0.2
+        },
+        "regime": "clean",
+        "train": 401986,
+        "benign": 401986
+      },
+      "oracle_mixed": {
+        "history": [
+          0.36933761835098267,
+          0.22946108877658844,
+          0.20228531956672668,
+          0.19026364386081696,
+          0.18234843015670776,
+          0.1761641949415207,
+          0.1697375625371933,
+          0.16736352443695068
+        ],
+        "settings": {
+          "seq_len": 32,
+          "n_features": 13,
+          "latent_dim": 16,
+          "head_hidden": 32,
+          "head_dropout": 0.2
+        },
+        "regime": "mixed",
+        "train": 354829,
+        "benign": 125749
+      },
+      "oracle_supervised": {
+        "history": [
+          0.661716878414154,
+          0.46126553416252136,
+          0.42609402537345886,
+          0.41269153356552124,
+          0.4037874937057495,
+          0.39712247252464294,
+          0.39117592573165894,
+          0.3890232443809509
+        ],
+        "settings": {
+          "seq_len": 32,
+          "n_features": 13,
+          "latent_dim": 16,
+          "head_hidden": 32,
+          "head_dropout": 0.2
+        },
+        "regime": "supervised",
+        "train": 354829,
+        "benign": 125749
+      },
+      "observable_mixed": {
+        "history": [
+          0.3568144738674164,
+          0.2222587913274765,
+          0.19824999570846558,
+          0.18643070757389069,
+          0.1813357174396515,
+          0.17614394426345825,
+          0.1716335117816925,
+          0.16881971061229706
+        ],
+        "settings": {
+          "seq_len": 32,
+          "n_features": 13,
+          "latent_dim": 16,
+          "head_hidden": 32,
+          "head_dropout": 0.2
+        },
+        "regime": "mixed",
+        "train": 334239,
+        "benign": 125749
+      },
+      "observable_supervised": {
+        "history": [
+          0.6768819689750671,
+          0.486586332321167,
+          0.45204150676727295,
+          0.4359563887119293,
+          0.4287760555744171,
+          0.4229477047920227,
+          0.4171083867549896,
+          0.413615345954895
+        ],
+        "settings": {
+          "seq_len": 32,
+          "n_features": 13,
+          "latent_dim": 16,
+          "head_hidden": 32,
+          "head_dropout": 0.2
+        },
+        "regime": "supervised",
+        "train": 334239,
+        "benign": 125749
+      }
+    },
+    "elapsed": 505.890165267,
+    "peak": 7236399104
+  },
+  "receipt1": {
+    "common_clean.pt": "241213d9195ea4cc4b2b3f75e46a215dfaa200372f0ac4b3e282ba362698b03e",
+    "common_mixed.pt": "96a3ab2635b4411b788c49b08851adc4af13a2bb8cd90c984dd4d825d7fab55f",
+    "common_supervised.pt": "e890b4eedc085e491bef1081020371719c8609b647a94b33eb1a03edd6f21463",
+    "observable_mixed.pt": "8fe8fde2691dd5499a7a743619036fc7bb0155ede9a91e2332cc8b2753cc0e12",
+    "observable_supervised.pt": "2acecdd495d0fa0627ed86ae6d5f25f3991de010f0358d12521613ec4ae228ab",
+    "oracle_mixed.pt": "a236c7b62dc0e129ed8c7362671a55084e273ea04e60a67db234678ba30a99e3",
+    "oracle_supervised.pt": "0153fc57b2726404e764b253f2ecf6f8066ac117bfa371387698418efe1bf8a0",
+    "prefix10.pt": "512ecef75ce3e169d72a29c7aa13b331d0d14fcc1f6e059922606c72237240c3",
+    "prefix20.pt": "3e02545e4301f0cbd639b867f7ce967edd8f1a2a83375879c96d1faf9f4e5001",
+    "prefix32.pt": "0170354c67df79cb61892cee43c3c83172dd41776a9bfde1f2d6c3a3de33d35c",
+    "prefix48.pt": "74988540969f228a34a4b06e16e1699db50e3d7cd0fb510d38b420f3af023c6e",
+    "prefix5.pt": "89683431c9bf6f2f55b0d38ffb75c14a639c9784910837d76c6a3c81ed5ec26b",
+    "prefix64.pt": "f5967186862211793a34ab6a072ba9bd7bbe7d9068e42b43b4129305da929871",
+    "projection.npy": "1b7526a99cdae011bbf6fb49d086226bd26913d76a3ed81e86fbbee4998255b0",
+    "scores.npz": "270b88e5f80393aff2c4b6a3b9531b394e737b0a71e435655278c46637243a49",
+    "run.json": "6d75ebf103991f861ad4e904f578fa26535d7ec090e8b356160869319f57e0bd"
+  },
+  "run2": {
+    "seed": 2,
+    "steps": 4096,
+    "batch": 512,
+    "env": {
+      "python": "3.10.18",
+      "torch": "2.4.0+cu124",
+      "numpy": "1.25.2",
+      "cuda": "12.4",
+      "gpu": "NVIDIA A100-SXM4-40GB",
+      "cudnn": 90100
+    },
+    "models": {
+      "common_clean": {
+        "history": [
+          0.34422826766967773,
+          0.22932441532611847,
+          0.20425879955291748,
+          0.18872672319412231,
+          0.17660917341709137,
+          0.16622045636177063,
+          0.16045773029327393,
+          0.1557672768831253
+        ],
+        "settings": {
+          "seq_len": 32,
+          "n_features": 13,
+          "latent_dim": 16,
+          "head_hidden": 32,
+          "head_dropout": 0.2
+        },
+        "regime": "clean",
+        "train": 502773,
+        "benign": 502773
+      },
+      "common_mixed": {
+        "history": [
+          0.601273775100708,
+          0.3639707565307617,
+          0.32642632722854614,
+          0.3119628429412842,
+          0.283559113740921,
+          0.27228453755378723,
+          0.26381590962409973,
+          0.25978681445121765
+        ],
+        "settings": {
+          "seq_len": 32,
+          "n_features": 13,
+          "latent_dim": 16,
+          "head_hidden": 32,
+          "head_dropout": 0.2
+        },
+        "regime": "mixed",
+        "train": 731853,
+        "benign": 502773
+      },
+      "common_supervised": {
+        "history": [
+          1.1954872608184814,
+          0.8295079469680786,
+          0.7731644511222839,
+          0.7483173608779907,
+          0.7226234078407288,
+          0.7114558219909668,
+          0.70015949010849,
+          0.6925478577613831
+        ],
+        "settings": {
+          "seq_len": 32,
+          "n_features": 13,
+          "latent_dim": 16,
+          "head_hidden": 32,
+          "head_dropout": 0.2
+        },
+        "regime": "supervised",
+        "train": 731853,
+        "benign": 502773
+      },
+      "prefix5": {
+        "history": [
+          0.20634689927101135,
+          0.08557315915822983,
+          0.07363759726285934,
+          0.06746673583984375,
+          0.0623004250228405,
+          0.05746787041425705,
+          0.05400848388671875,
+          0.05168099328875542
+        ],
+        "settings": {
+          "seq_len": 64,
+          "n_features": 13,
+          "latent_dim": 16,
+          "head_hidden": 32,
+          "head_dropout": 0.2
+        },
+        "regime": "clean",
+        "train": 401986,
+        "benign": 401986
+      },
+      "prefix10": {
+        "history": [
+          0.28367647528648376,
+          0.14165443181991577,
+          0.1265345811843872,
+          0.1185179278254509,
+          0.11314436048269272,
+          0.10828544944524765,
+          0.10418049246072769,
+          0.10161643475294113
+        ],
+        "settings": {
+          "seq_len": 64,
+          "n_features": 13,
+          "latent_dim": 16,
+          "head_hidden": 32,
+          "head_dropout": 0.2
+        },
+        "regime": "clean",
+        "train": 401986,
+        "benign": 401986
+      },
+      "prefix20": {
+        "history": [
+          0.3532368540763855,
+          0.20050902664661407,
+          0.17196021974086761,
+          0.158827006816864,
+          0.15073053538799286,
+          0.14521457254886627,
+          0.14046107232570648,
+          0.13689132034778595
+        ],
+        "settings": {
+          "seq_len": 64,
+          "n_features": 13,
+          "latent_dim": 16,
+          "head_hidden": 32,
+          "head_dropout": 0.2
+        },
+        "regime": "clean",
+        "train": 401986,
+        "benign": 401986
+      },
+      "prefix32": {
+        "history": [
+          0.37957626581192017,
+          0.23495285212993622,
+          0.2068312019109726,
+          0.18722841143608093,
+          0.17474931478500366,
+          0.16723982989788055,
+          0.1605769842863083,
+          0.1559423953294754
+        ],
+        "settings": {
+          "seq_len": 64,
+          "n_features": 13,
+          "latent_dim": 16,
+          "head_hidden": 32,
+          "head_dropout": 0.2
+        },
+        "regime": "clean",
+        "train": 401986,
+        "benign": 401986
+      },
+      "prefix48": {
+        "history": [
+          0.38919493556022644,
+          0.24398134648799896,
+          0.21342939138412476,
+          0.19374871253967285,
+          0.1825675070285797,
+          0.17579680681228638,
+          0.17017579078674316,
+          0.1656724363565445
+        ],
+        "settings": {
+          "seq_len": 64,
+          "n_features": 13,
+          "latent_dim": 16,
+          "head_hidden": 32,
+          "head_dropout": 0.2
+        },
+        "regime": "clean",
+        "train": 401986,
+        "benign": 401986
+      },
+      "prefix64": {
+        "history": [
+          0.4060625433921814,
+          0.2518942058086395,
+          0.22205793857574463,
+          0.20174245536327362,
+          0.19039882719516754,
+          0.1839786022901535,
+          0.17768390476703644,
+          0.1729545146226883
+        ],
+        "settings": {
+          "seq_len": 64,
+          "n_features": 13,
+          "latent_dim": 16,
+          "head_hidden": 32,
+          "head_dropout": 0.2
+        },
+        "regime": "clean",
+        "train": 401986,
+        "benign": 401986
+      },
+      "oracle_mixed": {
+        "history": [
+          0.36377421021461487,
+          0.22820411622524261,
+          0.2014462798833847,
+          0.1909916251897812,
+          0.1822671890258789,
+          0.17793668806552887,
+          0.1724543571472168,
+          0.17065367102622986
+        ],
+        "settings": {
+          "seq_len": 32,
+          "n_features": 13,
+          "latent_dim": 16,
+          "head_hidden": 32,
+          "head_dropout": 0.2
+        },
+        "regime": "mixed",
+        "train": 354829,
+        "benign": 125749
+      },
+      "oracle_supervised": {
+        "history": [
+          0.6542006134986877,
+          0.46728068590164185,
+          0.43231692910194397,
+          0.41860926151275635,
+          0.40594133734703064,
+          0.39950641989707947,
+          0.390986829996109,
+          0.38782429695129395
+        ],
+        "settings": {
+          "seq_len": 32,
+          "n_features": 13,
+          "latent_dim": 16,
+          "head_hidden": 32,
+          "head_dropout": 0.2
+        },
+        "regime": "supervised",
+        "train": 354829,
+        "benign": 125749
+      },
+      "observable_mixed": {
+        "history": [
+          0.3572446405887604,
+          0.2263164222240448,
+          0.2021940052509308,
+          0.18862341344356537,
+          0.17911416292190552,
+          0.17641620337963104,
+          0.17077556252479553,
+          0.1661769449710846
+        ],
+        "settings": {
+          "seq_len": 32,
+          "n_features": 13,
+          "latent_dim": 16,
+          "head_hidden": 32,
+          "head_dropout": 0.2
+        },
+        "regime": "mixed",
+        "train": 334239,
+        "benign": 125749
+      },
+      "observable_supervised": {
+        "history": [
+          0.6703280210494995,
+          0.4867204427719116,
+          0.4536229074001312,
+          0.4384155571460724,
+          0.42821553349494934,
+          0.42396432161331177,
+          0.41707149147987366,
+          0.4107303023338318
+        ],
+        "settings": {
+          "seq_len": 32,
+          "n_features": 13,
+          "latent_dim": 16,
+          "head_hidden": 32,
+          "head_dropout": 0.2
+        },
+        "regime": "supervised",
+        "train": 334239,
+        "benign": 125749
+      }
+    },
+    "elapsed": 509.206953497,
+    "peak": 7236399104
+  },
+  "receipt2": {
+    "common_clean.pt": "beb4536ceded789b4dd17c237dad34ee7adfacf799e0c011d5b2937d71094ad9",
+    "common_mixed.pt": "8a62d69163f7ba10c5739516cd34e38145d51f3ff461c949451c3291f45fbf59",
+    "common_supervised.pt": "62948bc25ed16d1a0a22bf91194973bd436d0f6ea8f74371f08bbab97e266506",
+    "observable_mixed.pt": "689193742b0ef9e1898566cb769037bbc6b52f716d0d3b3158e903719dc479b0",
+    "observable_supervised.pt": "becd423aad3ff3a9faebb7b883f4be7b46f58adc6bf4c2fe3dad267861d39e0e",
+    "oracle_mixed.pt": "f091b8a96a78a4374ba87737e48f15745e0c7e9aa7181b197ee09ff7083a746f",
+    "oracle_supervised.pt": "7c554dfb6d8ac39cc7e81c3aa997b32736d3c046ae86c2998f32663967cf616b",
+    "prefix10.pt": "abd7874ef18cc958a5421a8de911c2c0205c3f8b77b34c8f441e085089613370",
+    "prefix20.pt": "d17a9a4a45727a0d0bc3b93f096604b5864c4069ee431d51a2a2abf6fc1b230e",
+    "prefix32.pt": "c49000884582100de8989b9552d03e6b8a687778552f6bc05b225a67482705b2",
+    "prefix48.pt": "3596341eba624719a9c8048a5fa2b7fda7a6da8d8e25b10823e7edb0daf76132",
+    "prefix5.pt": "eaad002301abadc83f031a6b10ae6611af5c7d558f1a65f3dbf9669edbe7ec89",
+    "prefix64.pt": "00a723fde6d19b9d8f1779d7d6e8ade39d8133ccd7eaaaba11385712aec5d136",
+    "projection.npy": "981ca9d6410ea03383f19f00c68bd637c9cb347849f990e3780bc33337d9e3d6",
+    "scores.npz": "030a8ae7065f7e1eedfcd8724b54e0f6f8d47036d44281bc2ebcb55195aa584f",
+    "run.json": "05b0a19b7534eafbe34a45e071985d3a3c67383c4b4bb6956324d4145c62e7c6"
+  }
+}
